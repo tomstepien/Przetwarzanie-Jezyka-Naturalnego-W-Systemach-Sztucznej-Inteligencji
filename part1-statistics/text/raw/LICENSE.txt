@@ -1,0 +1,8 @@
+gutenberg/          — works from Project Gutenberg (gutenberg.org), public domain in the USA:
+                      #17340 Pérez Galdós, Marianela; #52597 Pardo Bazán, Insolación y Morriña;
+                      #49836 Unamuno, Niebla; #25640 Blasco Ibáñez, Los argonautas;
+                      #13507 Quiroga, Cuentos de amor de locura y de muerte.
+wikipedia_random/   — random articles from the Spanish Wikipedia (es.wikipedia.org), CC BY-SA 4.0 license
+                      (https://creativecommons.org/licenses/by-sa/4.0/). The article title is the first line
+                      of each file; authors: Wikipedia editors, revision history at es.wikipedia.org/wiki/<title>.
+Downloaded with download_corpus.py (November 2026). The cleaned version is in text/corpus.

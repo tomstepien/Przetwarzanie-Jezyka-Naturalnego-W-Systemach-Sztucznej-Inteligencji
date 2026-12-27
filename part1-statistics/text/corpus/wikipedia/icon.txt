@@ -1,0 +1,84 @@
+icon es un lenguaje de programación de muy alto nivel especialmente recomendado para trabajar con cadenas de texto ya que permite una programación rápida y concisa puede ser usado para análisis y formateo de textos inteligencia artificial o programación de prototipos las últimas versiones además incluyen gráficos y facilidades gui fue diseñado en los años por ralph e griswold y otros colaboradores en el department of computer science de la universidad de arizona griswold que lideraba el proyecto ya tenía experiencia anterior en el diseño de lenguajes de alto nivel ya que fue uno de los creadores de snobol del que tomaron algunas características
+se deriva de la clase algol de los lenguajes de programación estructurada por lo que tiene una sintaxis similar a la de pero sobre todo a la de pascal ya que utiliza el símbolo para las asignaciones por otra parte se asemeja a en la utilización de los corchetes para estructurar el programa y en la ejecución de un procedimiento principal llamado main
+otras características comunes a otros lenguajes de programación de scripting es que no es necesario declarar las variables los tipos son emitidos automáticamente y los números pueden ser convertidos a cadena de caracteres y volver automáticamente otro aspecto a destacar es la ausencia de un carácter de fin de línea las líneas no terminan en punto y coma como en el caso de por ejemplo sino que terminan en una coma implícita siempre que la línea tenga sentido
+los procedimientos son los bloques de construcción básicos en los programas aunque los nombres y palabras utilizadas en icon se asemejen más a pascal el funcionamiento es más similar al que se le da en y puede devolver valores
+hay expresiones condicionales que pueden tener éxito y producir un resultado o fallar y no producir ningún resultado un ejemplo es la operación de comparación que tendrá éxito siempre que el valor de sea mayor que el de algo parecido ocurre con que tendrá éxito cuando el valor de se encuentre entre el de y el de
+el éxito o el fracaso de las operaciones condicionales se utiliza en lugar de valores booleanos para conducir las estructuras de control en icon por ejemplo
+if then
+se asignaría el valor de a en el caso de que el valor de sea mayor que el de y se le asignaría el valor de en el caso contrario
+la utilidad de estos conceptos de éxito o fracaso es ilustrada mediante la orden find que falla en el caso de que no sea una subcadena de por ejemplo
+if find or line then
+esto devolvería que es la posición de la cadena line en la que se encuentra la subcadena or en el caso de que no se encuentre la subcadena el programa no devolvería ningún resultado
+muchas expresiones son condicionales un ejemplo es read que devuelve la siguiente línea de un archivo de entrada y termina cuando se alcanza el final del archivo
+while line read do
+esta expresión copia el archivo de entrada en el archivo de salida
+si un argumento de una función falla la función no se llama la llamada falla
+en algunas situaciones una expresión puede ser capaz de producir más de un resultado diferente por ejemplo
+sentence store it in the neighboring harbor
+aquí la subcadena or se repite veces a lo largo de la cadena en la posición y muchos lenguajes superan este problema eligiendo solo una de las opciones generalmente se quedan con el primer resultado obtenido en este caso el sin embargo en icon podemos generar los resultados distintos
+los resultados que produce un generador dependerá del contexto en una situación en la que únicamente uno de los resultados en necesario se produce así
+lo que asignaría a la variable el valor
+si el resultado de un generador no da lugar al éxito de la expresión que encierra entonces la condición falla pero el generador se reanuda para producir otro valor un ejemplo
+en este ejemplo el primer resultado obtenido sería pero como no cumple la condición de que sea menor que la expresión falla pero se volverá a ejecutar hasta encontrar el siguiente resultado que sí cumple la condición impuesta y lo mismo ocurre con el en estos casos la operación de comparación tiene éxito
+la anterior expresión se puede expresar también de la siguiente manera
+write find or sentence
+es posible utilizar las expresiones en situaciones difíciles y rebuscadas como por ejemplo
+find or sentence find and sentence
+tendrá éxito cuando la subcadena or de la cadena sentence se encuentre en la misma posición que la subcadena and en la cadena sentence
+un generador se puede reanudar repetidas veces para producir todos sus resultados mediante el uso de las tareas de control de cada estructura
+este bucle escribirá todas las posiciones en las que se encuentre la subcadena or dentro de la oración sentence otra expresión que realiza la misma tarea que la anterior es la siguiente
+existen varios generadores prediseñados en icon uno de los más conocidos es
+to
+un ejemplo de su uso
+every to do
+o esta otra opción más compacta
+every to
+estas expresiones ejecutaran para cada valor de que se encuentre entre y
+hay otras estructuras de control relacionadas con la generación una de ellas es la alternancia
+que generará los resultados de expr seguidos de los de expr por ejemplo
+escribirá la posición de or en sentence seguido de la posición de la misma subcadena or en sentence otra forma de escribir esta instrucción
+otro uso de la alternancia es el que pone de manifiesto la siguiente orden
+que tendrá éxito cuando o bien o bien o bien tengan el valor o
+los procedimientos podrán ser usados para añadir generadores al repertorio de los incluidos en icon por ejemplo
+every find do
+if then suspende
+este procedimiento genera el valor de las posiciones de que también ocurren en la estructura de control suspend devuelve un valor desde el procedimiento pero lo deja en suspensión para que pueda ser reanudado por otro valor cuando el bucle termina el control de las corrientes de fuera del final del procedimiento sin producir otro valor
+para operaciones complicadas sobre las posiciones en las cadenas y en las que es muy fácil cometer un error icon facilita la tarea gestionando automáticamente las posiciones de cada cadena por ejemplo
+expr
+donde es la cadena que hay que examinar y expr es una expresión que se encarga de llevar a cabo la exploración la exploración empieza en la posición
+la función move se mueve por la cadena hasta la posición y produce en la salida la subcadena contenida entre las posiciones anteriores y dicha posición si esta subcadena no pudiera ser producida porque la cadena original no es lo suficientemente larga la función falla por ejemplo
+line while write move
+que escribe subcadenas de dos caracteres consecutivos de la línea y parará cuando acabe la línea
+otra función de combinación es la tab que se establece en la posición y devuelve la subcadena contenida entre las anteriores y las nuevas posiciones por ejemplo
+line if tab then
+lo que escribiría todos los caracteres desde la posición hasta el final siempre y cuando la función no falle por lo que la cadena debe ser lo suficientemente larga
+las funciones de análisis como find pueden ser usadas en la exploración de una cadena por ejemplo
+line while write tab find or
+que escribirá todas las subcadenas que encuentre en la línea antes de la posición en la que se encuentra la subcadena or find encuentra una posición que es utilizada por tab para producir las subcadenas
+otro ejemplo de utilización de las funciones de análisis en exploración de cadenas es
+line while tab upto letters do
+esto escribiría todas las palabras en línea
+si bien las cadenas son secuencias de caracteres las listas en icon son secuencias de valores de tipo arbitrario son creadas asignando a una variable una lista de valores entre corchetes así
+car
+la lista car tiene cuatro valores dos de los cuales son cadenas y otros dos son enteros los valores de una lista no tienen porque ser todos del mismo tipo de hecho en una lista se pueden introducir cualquier tipo de valores incluso una lista dentro de otra
+inventario
+también pueden ser creadas mediante
+que creará una lista de valores cada uno con el valor de
+se pueden añadir valores en una lista directamente a una posición por ejemplo
+esta instrucción cambiaría el último valor de la lista car a si la posición indicada no pertenece a la lista falla
+los valores en una lista son generados por así
+escribe todos los valores en
+las listas pueden ser manipuladas como pilas o colas la función push añade el valor de al extremo izquierdo de la lista automáticamente aumentando el tamaño de en del mismo modo pop elimina el valor del extremo izquierdo de la lista disminuyendo automáticamente en el tamaño total además de devolver el valor eliminado
+un conjunto es una colección de valores para crear un conjunto vacío se utiliza set alternativamente set produce un conjunto de los valores en la lista por ejemplo
+set
+se asigna al conjunto que contiene el entero la cadena abc y una lista vacía
+la función member tiene éxito si es un miembro de la serie pero falla en otro caso la función insert añade a la serie mientras que la función delete hace justamente la operación contraria los valores de un conjunto no se pueden repetir si se intenta insertar un valor en un conjunto que ya contiene dicho valor fallará la instrucción generará los miembros del conjunto
+un ejemplo simple de la utilización de los conjuntos en el que se enumeran todas las palabras que aparecen en el fichero de entrada
+while line read do
+line while tab upto letters do
+icon soporta gráficos de alto nivel aportando una serie de facilidades
+se pueden abrir y cerrar ventanas cuando se desee
+el texto puede ser escrito en ventanas con una gran variedad de tamaños y estilos
+se pueden utilizar puntos líneas polígonos círculos áreas y suavizar las curvas
+utilizar colores en texto y elementos gráficos
+los archivos de imagen pueden ser leídos y escritos

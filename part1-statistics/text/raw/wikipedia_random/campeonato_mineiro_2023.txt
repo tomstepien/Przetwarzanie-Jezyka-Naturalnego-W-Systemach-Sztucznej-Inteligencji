@@ -1,0 +1,136 @@
+Campeonato Mineiro 2023
+El Campeonato Mineiro de 2023 fue la edición 109.ª del principal campeonato de clubes de fútbol del estado de Minas Gerais. El torneo fue organizado por la Federação Mineira de Futebol y está entre los torneos más importantes del país. Concedió cinco cupos a la Copa de Brasil 2024 y tres más al Campeonato Brasileño de Serie D para equipos que no pertenezcan a ninguna de las demás categorías.
+Atlético Mineiro se convirtió en tetracampeón consecutivo tras vencer en la final a su clásico rival, América Mineiro, por un marcador global de 5-2, consiguiendo así su título número 48.
+Los 12 equipos participantes del Módulo I serán divididos en tres grupos de cuatro participantes cada uno, en el que los equipos de cada grupo se enfrentarán a los equipos de los dos restantes. De esta forma, todos los equipos jugarán ocho partidos en total durante la primera fase del campeonato.
+De acuerdo con el reglamento de la competición, los cuatro mejores equipos de la primera fase (es decir, los tres líderes de cada grupo y el mejor segundo) clasificarán a las semifinales del campeonato. Seguidamente, los clubes que se encuentren entre la quinta y la octava posición disputarán la Copa Inconfidência, mientras que los tres equipos con el menor puntaje (independientemente al grupo que pertenezcan) clasificarán al repechaje para mantenerse en el Módulo I del Campeonato Mineiro.
+En la fase final, se jugarán las semifinales y la final en partidos de ida y vuelta. Los mejores equipos en cada fase clasificarán a la siguiente hasta llegar al campeón del torneo. De esta misma forma, se desarrollará la Copa Inconfidência con semifinales y final en partidos de ida y vuelta hasta alcanzar al campeón de esta copa. Por último, los tres equipos del repechaje disputarán partidos de ida y vuelta entre sí completando cuatro juegos cada uno, en el cual los dos equipos con el menor puntaje descenderán al Módulo II del Campeonato Mineiro.
+En caso de empate en la primera fase, se sigue el siguiente orden:
+Mayor número de partidos ganados.
+Mejor diferencia de gol.
+Mayor número de goles a favor.
+Menor número de tarjetas rojas recibidas.
+Menor número de tarjetas amarillas recibidas.
+En caso de empate en el triangular de descenso, se sigue el siguiente orden:
+Mayor número de partidos ganados.
+Mejor diferencia de gol.
+Mayor número de goles a favor.
+Menor número de tarjetas rojas recibidas.
+Menor número de tarjetas amarillas recibidas.
+En caso de empate en las fases de semifinal y final del Campeonato o de la Copa Inconfidência, se sigue el siguiente orden:
+Mejor diferencia de gol.
+Rendimiento en la primera fase del torneo.
+|- style="vertical-align: top;"
+{| class="wikitable sortable" border="1" style="font-size: 85%;"
+! width="300"| Ascendidos del Módulo II 2022
+|- style="background: #CCFFCC"
+|Democrata de Sete Lagoas
+|- style="background: #CCFFCC"
+|- style="background: #CCFFCC"
+Equipo Ciudad Estadio (Capacidad) Posición 2022 Títulos (último) América Mineiro Belo Horizonte Independência (23 018) 7.º 16 (2016) Athletic Club São João del-Rei Joaquim Portugal (3500) 3.º 0 Atlético Mineiro Belo Horizonte Independência (23 018)  Campeón 47 (2022) Caldense Poços de Caldas Ronaldo Junqueira (7600) 4.º 1 (2002) Cruzeiro Belo Horizonte Mineirão (61 846) 2.º 38 (2019) Democrata - GV Governador Valadares Mamudão (8678) 5.º 0 Democrata - SL Sete Lagoas Arena do Jacaré (20 500) 1.º (Módulo II)  0 Ipatinga Ipatinga Ipatingão (22 500) 2.º (Módulo II)  1 (2005) Patrocinense Patrocínio Pedro Alves (8000) 9.º 0 Pouso Alegre Pouso Alegre Manduzão (26 000) 10.º 0 Tombense Tombos Almeidão (3050) 6.º 0 Villa Nova Nova Lima Castor Cifuentes (5160) 8.º 5 (1951)
+Pos.EquiposPJPGPEPPGFGCDif.Pts.1.Atlético Mineiro 8  6  2  0  15  5  +10 202.Athletic Club 8  4  3  1  13  8  +5 153.Villa Nova 8  3  1  4  8  14  −6 104.Pouso Alegre 8  2  4  2  7  10  −3 10
+Pos.EquiposPJPGPEPPGFGCDif.Pts.1.América Mineiro 8  5  3  0  15  6  +9 182.Caldense 8  1  2  5  9  15  −6 53.Patrocinense 8  1  1  6  8  13  −5 44.Democrata - SL 8  0  4  4  6  12  −6 4
+Pos.EquiposPJPGPEPPGFGCDif.Pts.1.Cruzeiro 8  3  3  2  11  7  +4 122.Tombense 8  3  2  3  14  12  +2 113.Democrata - GV 8  2  4  2  8  10  −2 104.Ipatinga 8  2  3  3  9  11  −2 9
+<small>Clasificados a la fase final.<small>Clasificados a la Copa Inconfidência.<small>Clasificados al Triangular de descenso.
+Los estadios y horarios del torneo se encuentra en la página oficial de la FMF. La hora de cada encuentro corresponde al huso horario correspondiente al estado de Minas Gerais (UTC-3). Fecha 1LocalResultadoVisitanteEstadioFechaHoraAthletic Club
+|3 - 1
+|rowspan=3|21 de enero
+|bgcolor=#D0E7FF|Atlético Mineiro2 - 1CaldenseIndependência16:30Patrocinense1 - 2Cruzeiro
+|0 - 4
+|bgcolor=#D0E7FF|América MineiroManduzão22 de enero18:30Democrata - GV
+|1 - 0
+|Democrata - SL
+|23 de enero
+|bgcolor=#D0E7FF|Villa Nova3 - 2IpatingaCastor Cifuentes22 de febrero
+Fecha 2LocalResultadoVisitanteEstadioFechaHoraCruzeiro1 - 1
+|rowspan=3|28 de enero
+|bgcolor=#D0E7FF|2 - 2Democrata - GVRonaldo Junqueira16:00Democrata - SL0 - 0
+|Arena do Jacaré
+|1 - 2
+|bgcolor=#D0E7FF|Atlético MineiroSoares de Azevedo29 de enero11:00América Mineiro
+|2 - 1
+|bgcolor=#D0E7FF|Ipatinga2 - 1PatrocinenseIpatingão1 de marzo20:00
+Fecha 3LocalResultadoVisitanteEstadioFechaHoraDemocrata - GV1 - 1
+|3 de febrero
+|Democrata - SL
+|0 - 1
+|bgcolor=#D0E7FF|Villa NovaArena do Jacaré4 de febrero16:00América Mineiro
+|1 - 0
+|bgcolor=#D0E7FF|Pouso Alegre3 - 2PatrocinenseManduzão17:00Ipatinga0 - 1Atlético Mineiro
+|bgcolor=#D0E7FF|Tombense3 - 0CaldenseSoares de Azevedo
+Fecha 4LocalResultadoVisitanteEstadioFechaHoraAthletic Club1 - 1
+|rowspan=2|7 de febrero
+|0 - 1
+|bgcolor=#D0E7FF|Pouso AlegreIndependência21:30Atlético Mineiro
+|3 - 0
+|Democrata - SL
+|rowspan=4|8 de febrero
+|0 - 1
+|bgcolor=#D0E7FF|IpatingaRonaldo Junqueira20:00Patrocinense1 - 2Tombense
+|bgcolor=#D0E7FF|1 - 1Democrata - GVCastor Cifuentes20:30
+|2 - 1
+|rowspan=2|11 de febrero
+|bgcolor=#D0E7FF|América Mineiro2 - 1Democrata - GVIndependência18:00Patrocinense
+|1 - 0
+|rowspan=3|12 de febrero
+|Democrata - SL
+|bgcolor=#D0E7FF|2 - 2IpatingaArena do Jacaré16:00Pouso Alegre1 - 1
+|bgcolor=#D0E7FF|1 - 1Atlético MineiroIndependência13 de febrero20:00
+Fecha 6LocalResultadoVisitanteEstadioFechaHoraAthletic Club
+|3 - 2
+|rowspan=2|17 de febrero
+|bgcolor=#D0E7FF|1 - 1América MineiroIpatingão21:30Atlético Mineiro
+|2 - 1
+|rowspan=3|18 de febrero
+|bgcolor=#D0E7FF|2 - 2Democrata - SLSoares de Azevedo17:00Villa Nova0 - 4Cruzeiro
+|bgcolor=#D0E7FF|Democrata - GV1 - 0Pouso AlegreMamudão20 de febrero20:30
+Fecha 7LocalResultadoVisitanteEstadioFechaHoraCaldense1 - 2Cruzeiro
+|23 de febrero
+|Democrata - SL
+|1 - 2
+|bgcolor=#D0E7FF|Athletic ClubArena do Jacaré25 de febrero16:00Atlético Mineiro1 - 1
+|bgcolor=#D0E7FF|1 - 1Democrata - GVPedro Alves18:00Ipatinga1 - 1
+|26 de febrero
+|bgcolor=#D0E7FF|Tombense3 - 0Villa NovaSoares de Azevedo27 de febrero19:00
+Fecha 8LocalResultadoVisitanteEstadioFechaHoraAmérica Mineiro
+|3 - 1
+|rowspan=8|4 de marzo
+|bgcolor=#D0E7FF|Athletic Club2 - 0IpatingaJoaquim PortugalCruzeiro1 - 1
+|Democrata - SL
+|Democrata - GV
+|0 - 3
+|bgcolor=#D0E7FF|Atlético MineiroMamudãoPouso Alegre1 - 1
+|bgcolor=#D0E7FF|Villa Nova1 - 0PatrocinenseCastor Cifuentes
+Pos.EquiposPJPGPEPPGFGCDif.Pts.1.Patrocinense 3  2  1  0  4  1  +3 72.Caldense 4  1  1  2  3  3  0 43.Democrata - SL 3  1  0  2  1  4  −3 3
+<small>Descendidos al Campeonato Mineiro - Módulo II 2024.
+Los estadios y horarios del torneo se encuentra en la página oficial de la FMF.
+La hora de cada encuentro corresponde al huso horario correspondiente al estado de Minas Gerais (UTC-3).
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 1
+! width="200" |Estadio
+! width="100" |Fecha
+! width="85"  |Hora
+|2 - 0
+|Democrata - SL
+|12 de marzo
+Fecha 2LocalResultadoVisitanteEstadioFechaHoraDemocrata - SL
+|1 - 0
+|Arena do Jacaré
+|18 de marzo
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 3
+! width="200" |Estadio
+! width="100" |Fecha
+! width="85"  |Hora
+|bgcolor=#D0E7FF|1 - 1PatrocinenseRonaldo Junqueira22 de marzo20:00
+|1 - 0
+|26 de marzo
+{|class="wikitable collapsible collapsed" style="font-size:95%; text-align: center; width: 95%;"
+!colspan="12" style="with: 100%;" align=center | Fecha 5
+! width="200" |Estadio
+! width="100" |Fecha
+! width="85"  |Hora
+|bgcolor=#D0E7FF|Caldense2 - 0Democrata - SLRonaldo Junqueira2 de abril16:00
+Fecha 6LocalResultadoVisitanteEstadioFechaHoraDemocrata - SL - PatrocinensePartido cancelado
+CampeónAtlético Mineiro48.º título
+El campeonato otorga tres cupos para la Copa de Brasil 2024 y, si algún equipo lo tiene garantizado por otra vía, pasará al siguiente en la clasificación general. Además, otorga tres cupos para la Serie D 2024 a los equipos que no se encuentren en ninguna de las demás categorías.''
+<small>Campeón y clasificado a la Copa de Brasil 2024.<small>Subcampeón y clasificado a la Copa de Brasil 2024.<small>Clasificado a la Copa de Brasil 2024.<small>Clasificado a la Serie D 2024.<small>Descendidos al Campeonato Mineiro - Módulo II 2024.
